@@ -1,0 +1,48 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+    text-align: center;
+}
+#gameboard {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-gap: 10px;
+    margin: 20px auto;
+    width: 320px;
+    background-color: aquamarine;
+}
+#gameboard div {
+    width: 100px;
+    height: 100px;
+    background-color: #fff;
+    border: 2px solid #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2em;
+    cursor: pointer;
+    background-color: aqua;
+}
+#gameboard div:hover {
+    background-color: #e0e0e0;
+}
+#reset-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1em;
+    cursor: pointer;
+}
+#status {
+    font-size: 1.5em;
+    margin-top: 20px;
+}
+#status {
+    color: #333;
+}
+#status.winner {
+    color: green;
+}
+#status.draw {
+    color: orange;
+}
