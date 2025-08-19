@@ -70,8 +70,5 @@ function checkWinner() {
     }
 }
 
-// Initialize the gameboard on page load
-// document.addEventListener('DOMContentLoaded', () => {
-//     renderGameboard();
-// });
+
 renderGameboard();
